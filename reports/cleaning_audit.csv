@@ -1,0 +1,9 @@
+issue,rows_before,rows_affected,rows_after,fix
+City variants,340249,102359,340249,"Strip, lowercase, map aliases; check store city."
+Raw UTC timestamps,340249,102224,340249,Convert UTC to IST.
+Refund timestamps outside purchase window,340249,36,340249,Retain; use original purchase date.
+Duplicate transactions,340249,3702,336547,Deduplicate validated order IDs.
+Test transactions,336547,900,335647,Exclude test orders.
+Cancelled transactions,335647,8661,326986,Exclude cancellations.
+Refund transactions,326986,10005,316981,Separate and link refunds.
+Missing delivered minutes,316981,0,316981,No imputation needed.

@@ -1,0 +1,5 @@
+metric,difference,ci_low,ci_high,p_value,method
+Night orders/user,0.09689418387677236,0.06724949178935746,0.12653887596418725,1.4921484906312238e-10,"OLS, HC1 robust SE; pre-order, GMV, conversion, tenure, city"
+Night conversion (pp),0.3508032760792283,-0.43351962295510954,1.1351261751135662,0.380687082150463,"OLS, HC1 robust SE; pre-order, GMV, conversion, tenure, city"
+Variable CM/user,-12.4926436001367,-14.171731620294892,-10.813555579978509,3.635142899771727e-48,"OLS, HC1 robust SE; pre-order, GMV, conversion, tenure, city"
+Allocated CM/user,-19.430978178597243,-20.73242128911208,-18.129535068082408,3.076098177265461e-188,"OLS, HC1 robust SE; pre-order, GMV, conversion, tenure, city"
