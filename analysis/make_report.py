@@ -142,7 +142,8 @@ page(story,"1 / Clean data and definitions",[
     pp("Blank promo codes (280,899 raw) represent no recorded promo; missing delivery time (18,921 raw) occurs on cancelled/refund records. Neither issue warrants blanket row deletion."),
     section("Metric contract"),
     pp("Night = 00:00 inclusive to 04:00 exclusive IST. Post-launch starts 28 Sep, 00:00 IST. AOV = gross GMV/orders; net GMV = GMV minus refunds; refund rate = refunded value/gross GMV; repeat = customers with 2+ selected orders divided by customers with at least one. Time classification uses purchase, never refund, timestamp."),
-    pp("AI assisted in code development; a first city mapping missed trailing whitespace (20,665 unmapped rows). The correction used strip plus store-city validation. An independent raw CSV/Decimal reconstruction reproduced all 12 SQL answers. See reports/ai_judgment.md and tests/verify_business_answers.py.","small")
+    section("AI judgment"),
+    pp("AI assisted with drafting the notebooks, SQL, experiment calculations, dashboard and report. An initial city mapping missed trailing whitespace (20,665 unmapped rows); stripping whitespace and validating against stores fixed it. A separate raw-data reconstruction reproduced all 12 SQL answers, and dashboard metric tests reconciled filtered results. See reports/ai_judgment.md.","small")
 ])
 # Economics
 period=f["period_economics"].set_index("daypart")

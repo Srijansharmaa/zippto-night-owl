@@ -1,13 +1,13 @@
-AI Judgment
+# AI Judgment
 
-AI was used to speed up code development, statistical analysis, dashboard creation and report drafting.
+AI assisted with drafting the cleaning and exploration notebooks, SQL queries, experiment calculations, dashboard code and report.
 
-Error identified and corrected
+## Error identified and corrected
 
-During data cleaning, the initial city standardisation missed trailing whitespace, leaving 20,665 city labels unmapped. Inspection of the raw values revealed the issue, which was corrected using .str.strip(). The standardised city names were then validated against the store dataset.
+The initial city standardisation missed trailing whitespace, leaving 20,665 raw city labels unmapped. Inspecting the raw values revealed the issue, which was corrected using `.str.strip()`. The standardised cities were then validated against the store dataset.
 
-Validation
+## Validation
 
-The cleaning results were reconciled with the original CSV files, and all 12 business answers were independently cross-checked. Dashboard metrics were validated against the cleaned data.
+The cleaning results were reconciled with the original CSVs, and a separate raw-data reconstruction reproduced all 12 SQL answers. Dashboard metric tests compared filtered results with the cleaned order data and full store-night cost calendar.
 
-For the experiment, randomisation balance, confidence intervals and weekly treatment effects were examined before drawing conclusions. The demand forecast was evaluated using chronological backtesting.
+For the experiment, randomisation balance, fee compliance, confidence intervals and weekly treatment effects were examined. Adjusted estimates were compared with the unadjusted results. The launch itself was not randomised, so repeat ordering alone does not establish habit formation. The demand forecast was evaluated using chronological backtesting.
